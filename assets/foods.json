@@ -1,0 +1,21 @@
+[
+    {
+      "id": "1",
+      "name": "Pizza",
+      "price": 9.99,
+      "description": "Delicious cheese pizza"
+    },
+    {
+      "id": "2",
+      "name": "Burger",
+      "price": 5.99,
+      "description": "Juicy beef burger"
+    },
+    {
+      "id": "3",
+      "name": "Sushi",
+      "price": 12.99,
+      "description": "Fresh sushi rolls"
+    }
+  ]
+  

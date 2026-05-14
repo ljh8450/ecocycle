@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "ecocycle-877da",
+          "appId": "1:692172188644:android:9ab3ab7cbc95ab89bf75f1",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ecocycle-877da",
+          "configurations": {
+            "android": "1:692172188644:android:9ab3ab7cbc95ab89bf75f1",
+            "ios": "1:692172188644:ios:6566f65fb95fbab9bf75f1",
+            "macos": "1:692172188644:ios:6566f65fb95fbab9bf75f1",
+            "web": "1:692172188644:web:e70f08c3a11867a3bf75f1",
+            "windows": "1:692172188644:web:6f02b70b312dde5dbf75f1"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
